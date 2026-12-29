@@ -1525,8 +1525,8 @@ tr:nth-child(even) td{{background:#f7f7f7}}
     <div class="sl"></div><div class="sl2">Assinatura da Revendedora</div></div>
   <div class="box" style="text-align:center; padding-top:15px;">
     <div class="bt" style="font-size:10pt;">Dúvidas ou Assistência</div>
-    <div style="font-size:13pt; font-weight:bold; margin-top:8px; color:#111;">Tatiane</div>
-    <div style="font-size:14pt; font-weight:bold; margin-top:4px; color:#333;">📞 913 699 267</div>
+    <div style="font-size:13pt; font-weight:bold; margin-top:8px; color:#111;">-------</div>
+    <div style="font-size:14pt; font-weight:bold; margin-top:4px; color:#333;">📞 ---------</div>
   </div>
 </div>
 <script>window.onload=function(){{window.print();}}</script>
